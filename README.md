@@ -33,3 +33,37 @@ Certifica-te de que tens o **Python** instalado no teu sistema.
 1. Clona o repositório:
    ```bash
    git clone [https://github.com/GBarbosa21/Pychef.git](https://github.com/GBarbosa21/Pychef.git)
+Acesse a pasta do projeto:
+
+Bash
+cd Pychef
+Executa o script principal:
+
+Bash
+python main.py
+(Ajusta o nome do ficheiro principal caso seja diferente no teu repositório).
+
+👤 Autor
+Desenvolvido por Gustavo Barbosa
+
+GitHub
+
+
+---
+
+## 2. Descrição para o WORKANA (Portfólio / Apresentação de Projeto)
+
+Se quiseres destacar este projeto no teu portfólio do Workana para demonstrar as tuas capacidades em lógica de programação, manipulação de dados e desenvolvimento de software em Python, podes usar a seguinte descrição:
+
+> ### 🍳 Pychef — Assistente Inteligente de Receitas em Python
+> 
+> **Resumo do Projeto:**
+> O **Pychef** é uma aplicação desenvolvida em **Python** que atua como um assistente culinário inteligente. O objetivo principal da ferramenta é cruzar os ingredientes disponíveis na despensa do utilizador com uma base de receitas, sugerindo pratos práticos, evitando o desperdício de alimentos e otimizando o planeamento de refeições.
+> 
+> **Principais Competências e Tecnologias Aplicadas:**
+> * **Python (Lógica e Backend):** Desenvolvimento de algoritmos de filtragem, estruturação de dados (dicionários e listas) e tratamento de entradas do utilizador.
+> * **Arquitetura Limpa e Modular:** Código organizado de forma a separar a lógica de processamento da apresentação, facilitando a escalabilidade do sistema.
+> * **Resolução de Problemas (Problem Solving):** Tradução de uma necessidade do quotidiano em uma solução automatizada, interativa e funcional.
+> 
+> **Valor Entregue:**
+> Este projeto demonstra a minha capacidade de criar aplicações lógicas funcionais em Python, estruturar dados de forma eficiente e entregar softwares limpos, testáveis e prontos para expansão.
