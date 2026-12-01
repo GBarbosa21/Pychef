@@ -15,19 +15,28 @@
 
     <link href="img/favicon.ico" rel="icon">
     <title>PyChef - Pedido</title>
-
 </head>
 
-<body class="over">
+<body class="over d-flex flex-column min-vh-100">
 
-    <!-- NavBar de cabeçalho-->
+    <!-- NavBar de cabeçalho -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <a class="navbar-brand PyTitulo" href="index.html">PyChef</a>
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
-            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
+
+        <div class="d-flex align-items-center order-lg-3">
+            <a class="btn btn-secondary mr-2 mr-lg-0" href="login.html" aria-label="Login">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-fill"
+                    viewBox="0 0 16 16">
+                    <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                </svg>
+            </a>
+            <button class="navbar-toggler ml-2" type="button" data-toggle="collapse" data-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="navbarNav">
             <ul class="navbar-nav">
                 <li class="nav-item active">
                     <a class="nav-link" href="menuFunc.html">Home <span class="sr-only">(current)</span></a>
@@ -40,69 +49,43 @@
                 </li>
             </ul>
         </div>
-        <a type="button" class="btn btn-secondary" href="login.html">
-            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-fill"
-                viewBox="0 0 16 16">
-                <path d="M3 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
-            </svg>
-        </a>
-
     </nav>
 
     <!-- CARDS DE PEDIDOS -->
-    <div class="jumbotron">
+    <div class="jumbotron flex-grow-1 mb-0">
         <div class="container">
-            <div class="row">
-                <div class="col-lg-8"></div>
-                <div class="col-sm-2">
-                    <form action="">
-                        <div class="input-group mb-3">
+            <form action="">
+                <!-- BARRA SUPERIOR: NÚMERO DA MESA E FINALIZAR -->
+                <div class="row justify-content-end align-items-center mb-3">
+                    <div class="col-12 col-sm-5 col-md-4 col-lg-3 mb-2 mb-sm-0">
+                        <div class="input-group">
                             <div class="input-group-prepend">
                                 <span class="input-group-text" id="Num_Mesa">Mesa:</span>
                             </div>
                             <input type="number" class="form-control" placeholder="0" min="0" max="10"
-                                aria-label="Username" aria-describedby="NumeroMesa" id="exampleInputMesa">
+                                aria-label="Número da Mesa" aria-describedby="Num_Mesa" id="exampleInputMesa">
                         </div>
-                </div>
-                <div class="col-md-2">
-                    <button type="submit" class="btn btn-success">Finalizar Pedido</button>
-                </div>
-            </div>
-            <div class="row my-3">
-                <!-- CARDs DE PEDIDOS -->
-                <!-- CARD PYCANHA -->
-                <div class="col-md-3">
-                    <div class="card bg-light mb-3 cardPed" style="max-width: 18rem;">
-                        <div class="card-header">PYcanha</div>
-                        <div class="card-body">
-                            <button
-                                onclick="document.querySelector('#steve').value=parseInt(document.querySelector('#steve').value)<1?parseInt(document.querySelector('#steve').value):parseInt(document.querySelector('#steve').value)-1"">-</button>
-                            <input type=" number" id="steve" min="0" max="20" value=0 class="wdtQtd">
-                                <button
-                                    onclick="document.querySelector('#steve').value=parseInt(document.querySelector('#steve').value)>19?parseInt(document.querySelector('#steve').value):parseInt(document.querySelector('#steve').value)+1">+</button>
-                                <button type="button" class="btn btn-success">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                                        class="bi bi-check" viewBox="0 0 16 16">
-                                        <path
-                                            d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425z">
-                                        </path>
-                                    </svg>
-                                </button>
-                        </div>
+                    </div>
+                    <div class="col-12 col-sm-auto">
+                        <button type="submit" class="btn btn-success btn-block">Finalizar Pedido</button>
                     </div>
                 </div>
 
-                <!-- CARD Bac#lhau -->
-                <div class="col-md-3">
-                    <div class="card bg-light mb-3 cardPed" style="max-width: 18rem;">
-                        <div class="card-header">Bac#lhau</div>
-                        <div class="card-body">
-                            <button
-                                onclick="document.querySelector('#steve1').value=parseInt(document.querySelector('#steve1').value)<1?parseInt(document.querySelector('#steve1').value):parseInt(document.querySelector('#steve1').value)-1"">-</button>
-                            <input type=" number" id="steve1" min="0" max="20" value=0 class="wdtQtd">
-                                <button
-                                    onclick="document.querySelector('#steve1').value=parseInt(document.querySelector('#steve1').value)>19?parseInt(document.querySelector('#steve1').value):parseInt(document.querySelector('#steve1').value)+1">+</button>
-                                <button type="button" class="btn btn-success">
+                <!-- GRADE DE PRATOS -->
+                <div class="row my-3">
+                    <!-- CARD PYCANHA -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3">
+                        <div class="card bg-light h-100 cardPed">
+                            <div class="card-header font-weight-bold">PYcanha</div>
+                            <div class="card-body d-flex align-items-center justify-content-between flex-wrap">
+                                <div class="d-flex align-items-center">
+                                    <button type="button" class="btn btn-outline-secondary btn-sm"
+                                        onclick="document.querySelector('#steve').value=parseInt(document.querySelector('#steve').value)<1?0:parseInt(document.querySelector('#steve').value)-1">-</button>
+                                    <input type="number" id="steve" min="0" max="20" value="0" class="form-control form-control-sm text-center mx-1 wdtQtd">
+                                    <button type="button" class="btn btn-outline-secondary btn-sm"
+                                        onclick="document.querySelector('#steve').value=parseInt(document.querySelector('#steve').value)>19?20:parseInt(document.querySelector('#steve').value)+1">+</button>
+                                </div>
+                                <button type="button" class="btn btn-success btn-sm">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
                                         class="bi bi-check" viewBox="0 0 16 16">
                                         <path
@@ -110,21 +93,23 @@
                                         </path>
                                     </svg>
                                 </button>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <!-- EXEMPLO -->
-                <div class="col-md-3">
-                    <div class="card bg-light mb-3 cardPed" style="max-width: 18rem;">
-                        <div class="card-header">Bac#lhau</div>
-                        <div class="card-body">
-                            <button
-                                onclick="document.querySelector('#steve2').value=parseInt(document.querySelector('#steve2').value)<1?parseInt(document.querySelector('#steve2').value):parseInt(document.querySelector('#steve2').value)-1"">-</button>
-                            <input type=" number" id="steve2" min="0" max="20" value=0 class="wdtQtd">
-                                <button
-                                    onclick="document.querySelector('#steve2').value=parseInt(document.querySelector('#steve2').value)>19?parseInt(document.querySelector('#steve2').value):parseInt(document.querySelector('#steve2').value)+1">+</button>
-                                <button type="button" class="btn btn-success">
+                    <!-- CARD Bac#lhau -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3">
+                        <div class="card bg-light h-100 cardPed">
+                            <div class="card-header font-weight-bold">Bac#lhau</div>
+                            <div class="card-body d-flex align-items-center justify-content-between flex-wrap">
+                                <div class="d-flex align-items-center">
+                                    <button type="button" class="btn btn-outline-secondary btn-sm"
+                                        onclick="document.querySelector('#steve1').value=parseInt(document.querySelector('#steve1').value)<1?0:parseInt(document.querySelector('#steve1').value)-1">-</button>
+                                    <input type="number" id="steve1" min="0" max="20" value="0" class="form-control form-control-sm text-center mx-1 wdtQtd">
+                                    <button type="button" class="btn btn-outline-secondary btn-sm"
+                                        onclick="document.querySelector('#steve1').value=parseInt(document.querySelector('#steve1').value)>19?20:parseInt(document.querySelector('#steve1').value)+1">+</button>
+                                </div>
+                                <button type="button" class="btn btn-success btn-sm">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
                                         class="bi bi-check" viewBox="0 0 16 16">
                                         <path
@@ -132,21 +117,23 @@
                                         </path>
                                     </svg>
                                 </button>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <!-- EXEMPLO 2 -->
-                <div class="col-md-3">
-                    <div class="card bg-light mb-3 cardPed" style="max-width: 18rem;">
-                        <div class="card-header">Bac#lhau</div>
-                        <div class="card-body">
-                            <button
-                                onclick="document.querySelector('#steve3').value=parseInt(document.querySelector('#steve3').value)<1?parseInt(document.querySelector('#steve3').value):parseInt(document.querySelector('#steve3').value)-1"">-</button>
-                            <input type=" number" id="steve3" min="0" max="20" value=0 class="wdtQtd">
-                                <button
-                                    onclick="document.querySelector('#steve3').value=parseInt(document.querySelector('#steve3').value)>19?parseInt(document.querySelector('#steve3').value):parseInt(document.querySelector('#steve3').value)+1">+</button>
-                                <button type="button" class="btn btn-success">
+                    <!-- EXEMPLO -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3">
+                        <div class="card bg-light h-100 cardPed">
+                            <div class="card-header font-weight-bold">Bac#lhau</div>
+                            <div class="card-body d-flex align-items-center justify-content-between flex-wrap">
+                                <div class="d-flex align-items-center">
+                                    <button type="button" class="btn btn-outline-secondary btn-sm"
+                                        onclick="document.querySelector('#steve2').value=parseInt(document.querySelector('#steve2').value)<1?0:parseInt(document.querySelector('#steve2').value)-1">-</button>
+                                    <input type="number" id="steve2" min="0" max="20" value="0" class="form-control form-control-sm text-center mx-1 wdtQtd">
+                                    <button type="button" class="btn btn-outline-secondary btn-sm"
+                                        onclick="document.querySelector('#steve2').value=parseInt(document.querySelector('#steve2').value)>19?20:parseInt(document.querySelector('#steve2').value)+1">+</button>
+                                </div>
+                                <button type="button" class="btn btn-success btn-sm">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
                                         class="bi bi-check" viewBox="0 0 16 16">
                                         <path
@@ -154,52 +141,77 @@
                                         </path>
                                     </svg>
                                 </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EXEMPLO 2 -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-3">
+                        <div class="card bg-light h-100 cardPed">
+                            <div class="card-header font-weight-bold">Bac#lhau</div>
+                            <div class="card-body d-flex align-items-center justify-content-between flex-wrap">
+                                <div class="d-flex align-items-center">
+                                    <button type="button" class="btn btn-outline-secondary btn-sm"
+                                        onclick="document.querySelector('#steve3').value=parseInt(document.querySelector('#steve3').value)<1?0:parseInt(document.querySelector('#steve3').value)-1">-</button>
+                                    <input type="number" id="steve3" min="0" max="20" value="0" class="form-control form-control-sm text-center mx-1 wdtQtd">
+                                    <button type="button" class="btn btn-outline-secondary btn-sm"
+                                        onclick="document.querySelector('#steve3').value=parseInt(document.querySelector('#steve3').value)>19?20:parseInt(document.querySelector('#steve3').value)+1">+</button>
+                                </div>
+                                <button type="button" class="btn btn-success btn-sm">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                        class="bi bi-check" viewBox="0 0 16 16">
+                                        <path
+                                            d="M10.97 4.97a.75.75 0 0 1 1.07 1.05l-3.99 4.99a.75.75 0 0 1-1.08.02L4.324 8.384a.75.75 0 1 1 1.06-1.06l2.094 2.093 3.473-4.425z">
+                                        </path>
+                                    </svg>
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
-                </form>
-            </div>
-            <!-- FIM CARDS PEDIDOS -->
+                <!-- FIM CARDS PEDIDOS -->
+            </form>
         </div>
+
         <button onclick="topFunction()" id="topButton" title="Voltar ao Topo" class="topButton">
             Voltar Ao topo
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up" viewBox="0 0 16 16">
                 <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5"/>
-              </svg>
+            </svg>
         </button>
     </div>
 
     <!-- FOOTER -->
-    <footer class="ftBS">
+    <footer class="ftBS mt-0">
         <div class="container">
-            <div class="row">
-                <div class="col-sm-1">
-                    <img src="img/garfo.png" class="imgFooter">
+            <div class="row align-items-center justify-content-center text-center">
+                <div class="col-4 col-sm-1 mb-3 mb-sm-0">
+                    <img src="img/garfo.png" class="imgFooter" alt="Garfo">
                 </div>
-                <div class="col-sm-2">
-                    <img src="img/vinho.png" class="imgFooter">
+                <div class="col-4 col-sm-2 mb-3 mb-sm-0">
+                    <img src="img/vinho.png" class="imgFooter" alt="Vinho">
                 </div>
-                <div class="col-sm-2">
-                    <img src="img/hamburguer.png" class="imgFooter">
+                <div class="col-4 col-sm-2 mb-3 mb-sm-0">
+                    <img src="img/hamburguer.png" class="imgFooter" alt="Hambúrguer">
                 </div>
-                <div class="col-sm-2">
-                    <img src="img/PyChefIc.png" class="pyImg">
-                    <p class="PyFoot">PyChef</p>
+                <div class="col-12 col-sm-2 my-2 my-sm-0">
+                    <img src="img/PyChefIc.png" class="pyImg" alt="Logo PyChef">
+                    <p class="PyFoot mb-0">PyChef</p>
                 </div>
-                <div class="col-sm-2">
-                    <img src="img/hamburguer.png" class="imgFooter">
+                <div class="d-none d-sm-block col-sm-2">
+                    <img src="img/hamburguer.png" class="imgFooter" alt="Hambúrguer">
                 </div>
-                <div class="col-sm-2">
-                    <img src="img/vinho.png" class="imgFooter ">
+                <div class="d-none d-sm-block col-sm-2">
+                    <img src="img/vinho.png" class="imgFooter" alt="Vinho">
                 </div>
-                <div class="col-sm-1">
-                    <img src="img/garfo.png" class="imgFooter">
+                <div class="d-none d-sm-block col-sm-1">
+                    <img src="img/garfo.png" class="imgFooter" alt="Garfo">
                 </div>
-
             </div>
         </div>
-        <!-- Criando um namimg rights da pagina -->
-        <p class="naming padFt">Desenvolvido com orgulho por PyChef. Todos os direitos reservados.</p>
+
+        <!-- Naming Rights -->
+        <p class="naming mt-4 mb-0">Desenvolvido com orgulho por PyChef. Todos os direitos reservados.</p>
     </footer>
 
     <!-- Option 1: jQuery and Bootstrap Bundle (includes Popper) -->
@@ -209,42 +221,14 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
         crossorigin="anonymous"></script>
-    <script src="js/meuScript.js" crossorigin="anonymous"
-        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"></script>
+    <script src="js/meuScript.js"></script>
 
-    <!-- Option 2: Separate Popper and Bootstrap JS -->
-    <!--
-    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
-    -->
     <script type="text/javascript">
-        function decrement() {
-            var input = document.querySelector('#steve');
-            var value = parseInt(input.value);
-            if (value > 0) {
-                input.value = value - 1;
-            }
-        }
-
-        function increment() {
-            var input = document.querySelector('#steve');
-            var value = parseInt(input.value);
-            if (value < 20) {
-                input.value = value + 1;
-            }
-        }
-
-        function callOnClickFunctions() {
-            decrement();
-            increment();
-        }
-
         // Pegar o botão
         var topButton = document.getElementById("topButton");
 
         // Mostrar o botão quando rolar 20px para baixo a partir do topo do documento
-        window.onscroll = function() {scrollFunction()};
+        window.onscroll = function () { scrollFunction() };
 
         function scrollFunction() {
             if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
@@ -256,8 +240,8 @@
 
         // Quando clicar no botão, rolar suavemente até o topo da página
         function topFunction() {
-            window.scrollTo({top: 0, behavior: 'smooth'});
-        }   
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
     </script>
 
 </body>

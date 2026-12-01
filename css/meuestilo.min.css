@@ -1,3 +1,21 @@
+/* =========================================
+   ESTILOS BASE (DESKTOP - MANTENDO ESSÊNCIA)
+   ========================================= */
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    overflow-y: auto;
+}
+
+.over {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
 .PyTitulo {
     text-align: center;
     font-size: 20px;
@@ -15,9 +33,11 @@
     background-image: url(../img/PyChefIc.png);
     background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: contain;
     width: 526px;
+    max-width: 100%;
     height: 526px;
+    margin: 0 auto;
 }
 
 .pySlogan {
@@ -25,18 +45,26 @@
     font-weight: 400;
     font-style: normal;
     color: black;
-    size: 55px;
-    margin-left: 730px;
-    margin-top: 30px;
+    font-size: clamp(28px, 4vw, 55px);
+    text-align: center;
+    margin-top: 20px;
+    margin-left: 0;
 }
 
 .linha {
-    text-align: center;
     width: 25%;
+    min-width: 160px;
     height: 2px;
-    border-width: 2px;
-    border-color: black;
-    margin-left: 660px;
+    border-top: 2px solid black;
+    margin: 15px auto;
+}
+
+.linha2 {
+    width: 28%;
+    min-width: 180px;
+    height: 2px;
+    border-top: 2px solid black;
+    margin: 15px auto;
 }
 
 .pyTxtBtn {
@@ -48,56 +76,57 @@
 
 .btn_menu {
     border-bottom: 3px solid black;
-    width: 35%;
+    min-width: 155px;
+    height: 60px;
     position: relative;
     color: black;
-    padding-left: 20px;
+    padding: 4px 16px;
+    transition: all 0.2s ease;
+    justify-content: center;
 }
 
 .pratxt {
     position: relative;
-    top: 13px;
+    top: 0;
     margin-left: 10px;
 }
 
 .btn_menu:hover {
-    width: 150px;
-    height: 60px;
     border-top: 1px solid black;
     border-left: 1px solid black;
     box-shadow: 2px 2px 2px black;
-    padding-left: 13px;
-    padding-top: 3px;
 }
 
 .btn-reserva {
-    width: 280px;
-    height: 50px;
+    width: 100%;
+    max-width: 290px;
+    min-height: 52px;
     border: 2px solid black;
     color: white;
     font-weight: bold;
     background-image: linear-gradient(to bottom, #ffffff 0%, #747474 51%, #000000 100%);
     text-align: center;
     position: relative;
-    right: 20px;
+    right: 0;
+    transition: all 0.2s ease;
 }
 
 .btn-reserva:hover {
     color: white;
-    width: 330px;
-    height: 60px;
-    position: relative;
-    right: 30px;
-    font-size: 25px;
+    transform: scale(1.05);
     box-shadow: 3px 3px rgb(146, 146, 146);
 }
+
+/* =========================================
+   CARDÁPIO / PRATOS
+   ========================================= */
 
 .Ptfont {
     font-family: "Libre Franklin", sans-serif;
     font-optical-sizing: auto;
     font-style: normal;
-    padding-top: 50px;
-    padding-right: 50px;
+    padding-top: 30px;
+    padding-right: 20px;
 }
 
 .linHr {
@@ -107,8 +136,10 @@
 }
 
 .cardaImg {
-    width: 320px;
+    width: 100%;
+    max-width: 320px;
     height: 200px;
+    object-fit: cover;
     border-radius: 80px;
     padding-top: 20px;
 }
@@ -126,14 +157,9 @@
     font-size: 30px;
 }
 
-.linha2 {
-    text-align: center;
-    width: 28%;
-    height: 2px;
-    border-width: 2px;
-    border-color: black;
-    margin-left: 660px;
-}
+/* =========================================
+   MESAS & FILA
+   ========================================= */
 
 .posFila {
     text-align: center;
@@ -143,7 +169,6 @@
 
 .tabMesas {
     width: 100%;
-
 }
 
 table,
@@ -170,8 +195,131 @@ th {
 
 .btnSairFila {
     width: 220px;
-    margin-left: 35%;
+    display: block;
+    margin: 20px auto;
 }
+
+.txtMesas {
+    text-align: center;
+    font-size: 30px;
+    font-family: "Macondo", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+}
+
+/* =========================================
+   LOGIN & CADASTRO
+   ========================================= */
+
+.login-section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px 15px;
+}
+
+.form-register {
+    width: 100%;
+    height: 100%;
+    margin: 10px 0;
+}
+
+.bgLog {
+    background-color: #252525;
+    margin-top: 60px;
+}
+
+.logForm {
+    width: 100%;
+    max-width: 450px;
+    min-height: 520px;
+    background-color: #242424;
+    margin: 60px auto 30px auto;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.txtLog {
+    color: white;
+}
+
+.logintxt {
+    font-size: xx-large;
+    font-family: sans, "Garamond";
+    color: white;
+    text-align: center;
+}
+
+.inptLog {
+    width: 85%;
+    margin: 0 auto;
+}
+
+/* =========================================
+   PEDIDOS, ESTOQUE & RESERVAS
+   ========================================= */
+
+.btn_pedido {
+    width: 100%;
+    max-width: 280px;
+    height: 50px;
+    border: 2px solid black;
+    color: white;
+    font-weight: bold;
+    background-image: linear-gradient(to bottom, #ffffff 0%, #747474 51%, #000000 100%);
+    text-align: center;
+    position: relative;
+    right: 0;
+}
+
+.tabEstoq {
+    margin-top: 8%;
+    margin-bottom: 8%;
+}
+
+.cardPed {
+    width: 100%;
+    max-width: 220px;
+    min-height: 160px;
+    margin: 15px auto;
+}
+
+.wdtQtd {
+    width: 60px;
+}
+
+.tabReserv {
+    min-height: 50px;
+    width: 100%;
+    border: 2px solid black;
+}
+
+.tabResTh {
+    text-align: center;
+}
+
+.lblReserva {
+    text-align: center;
+    font-size: 20px;
+    font-family: "Macondo", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+}
+
+.lblCardRes {
+    text-align: center;
+    font-size: 18px;
+    font-family: "Macondo", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+}
+
+/* =========================================
+   RODAPÉ & BOTÃO TOPO
+   ========================================= */
 
 .foot {
     padding-left: 5%;
@@ -194,7 +342,7 @@ th {
     font-weight: 400;
     font-style: normal;
     color: black;
-    padding-right: 60px;
+    padding-right: 0;
 }
 
 .ftBS {
@@ -206,126 +354,28 @@ th {
     background-color: #333;
     color: #fff;
     text-align: center;
-    padding: 2px;
-    left: 0;
-    bottom: 0;
+    padding: 8px 10px;
     width: 100%;
     font-family: 'Arial', sans-serif;
+    font-size: 14px;
 }
 
 .padFt {
-    margin-top: 8%;
-}
-
-.tabReserv {
-    height: 50px;
-    width: 100%;
-    border: 2px solid black;
-}
-
-.tabResTh {
-    text-align: center;
-}
-
-.login-section {
-    width: 100%;
-    height: 800px;
-    padding-top: 10px;
-}
-
-.form-register {
-    width: 100%;
-    height: 100%;
-    margin: 20px;
-}
-
-.bgLog {
-    background-color: #252525;
-    margin-top: 100px;
-}
-
-.logForm {
-    width: 450px;
-    height: 520px;
-    background-color: #242424;
-    margin-right: 10%;
-    border: 1px solid black;
-    border-radius: 20px;
-    margin-top: 100px;
-}
-
-.txtLog {
-    color: white;
-}
-
-.logintxt {
-    font-size: xx-large;
-    font-family: sans, "Garamond";
-    color: white;
-    text-align: center;
-}
-
-
-.inptLog {
-    width: 80%;
-}
-
-.btn_pedido {
-    width: 280px;
-    height: 50px;
-    border: 2px solid black;
-    color: white;
-    font-weight: bold;
-    background-image: linear-gradient(to bottom, #ffffff 0%, #747474 51%, #000000 100%);
-    text-align: center;
-    position: relative;
-    right: 20px;
-}
-
-.tabEstoq {
-    margin-top: 15%;
-    margin-bottom: 15%;
-}
-
-.cardPed {
-    width: 200px;
-    height: 160px;
-    margin: 5%;
-}
-
-.wdtQtd {
-    width: 50px;
-}
-
-.over {
-    overflow: scroll;
-}
-
-body {
-    overflow: hidden;
-}
-
-.txtMesas {
-    text-align: center;
-    font-size: 30px;
-    font-family: "Macondo", cursive;
-    font-weight: 400;
-    font-style: normal;
-    color: white;
+    margin-top: 4%;
 }
 
 .topButton {
     display: none;
     position: fixed;
     bottom: 20px;
-    right: 30px;
+    right: 20px;
     z-index: 99;
     border: none;
     outline: none;
     background-color: #000;
     color: white;
     cursor: pointer;
-    padding: 15px;
+    padding: 12px 15px;
     border-radius: 10px;
 }
 
@@ -333,20 +383,126 @@ body {
     background-color: #555;
 }
 
-.lblReserva{
-    text-align: center;
-    font-size: 20px;
-    font-family: "Macondo", cursive;
-    font-weight: 400;
-    font-style: normal;
-    color: black;
+/* =========================================
+   MEDIA QUERIES - TABLETS (até 991px)
+   ========================================= */
+@media (max-width: 991.98px) {
+    .bg-icon {
+        max-width: 380px;
+    }
+
+    .Ptfont {
+        padding-top: 25px;
+        padding-right: 10px;
+    }
+
+    table,
+    td,
+    th {
+        font-size: 22px;
+        height: 65px;
+        padding-left: 10px;
+    }
+
+    .tabFila {
+        width: 100%;
+    }
+
+    .bgLog,
+    .logForm {
+        margin-top: 30px;
+    }
 }
 
-.lblCardRes{
-    text-align: center;
-    font-size: 18px;
-    font-family: "Macondo", cursive;
-    font-weight: 400;
-    font-style: normal;
-    color: black;
+/* =========================================
+   MEDIA QUERIES - CELULARES (até 767px)
+   ========================================= */
+@media (max-width: 767.98px) {
+    .jumbotron {
+        padding: 1.5rem 1rem;
+    }
+
+    .bg-icon {
+        max-width: 260px;
+    }
+
+    .pySlogan {
+        font-size: 28px;
+        margin-top: 15px;
+    }
+
+    .linha,
+    .linha2 {
+        width: 60%;
+    }
+
+    .btn_menu {
+        width: 220px;
+    }
+
+    .btn-reserva {
+        max-width: 260px;
+        font-size: 18px;
+    }
+
+    .btn-reserva:hover {
+        transform: none;
+    }
+
+    .Ptfont {
+        padding-top: 15px;
+        padding-right: 0;
+        text-align: center;
+    }
+
+    .cardaImg {
+        max-width: 260px;
+        height: 170px;
+        border-radius: 40px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .cardaTxt {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .cardaPrice {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    table,
+    td,
+    th {
+        font-size: 16px;
+        height: 50px;
+        padding-left: 8px;
+    }
+
+    .posFila,
+    .txtMesas {
+        font-size: 22px;
+    }
+
+    .btnSairFila {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .logForm {
+        padding: 20px 15px;
+        min-height: auto;
+        border-radius: 15px;
+    }
+
+    .inptLog {
+        width: 95%;
+    }
+
+    .foot {
+        padding-left: 0;
+        text-align: center;
+    }
 }
